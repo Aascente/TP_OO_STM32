@@ -1,0 +1,12 @@
+# Fichiers compilés
+build/
+*.class
+
+# Javadoc générée (make docs)
+docs/
+
+# Fichiers système et IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
